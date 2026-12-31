@@ -1,0 +1,11 @@
+{
+  "name": "game-toolkit",
+  "owner": { "name": "Ahmed20262026-coder" },
+  "plugins": [
+    {
+      "name": "game-toolkit",
+      "source": "./",
+      "description": "Picks and connects open-source tools for games, 3D assets, UI design and engineering simulation."
+    }
+  ]
+}

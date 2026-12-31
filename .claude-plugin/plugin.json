@@ -1,0 +1,6 @@
+{
+  "name": "game-toolkit",
+  "version": "0.1.0",
+  "description": "Routes game, 3D, UI and engineering-simulation work to the right open-source skill, library or MCP server, and fetches it on demand at a pinned commit.",
+  "skills": "./.claude/skills/"
+}
